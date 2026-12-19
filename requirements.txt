@@ -11,3 +11,4 @@ sqlalchemy
 python-jose[cryptography]
 psycopg2-binary
 tavily-python
+psycopg[binary]>=3.2,<4
