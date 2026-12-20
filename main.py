@@ -555,7 +555,7 @@ async def coach(msg: MessageRequest,
 
         welcome_completion = await asyncio.to_thread(
             lambda: groq_client.chat.completions.create(
-                model="llama-3.3-70b-versatile",
+                model="openai/gpt-oss-120b",
                 messages=[{
                     "role": "system",
                     "content": (
@@ -591,7 +591,7 @@ async def coach(msg: MessageRequest,
         try:
             title_completion = await asyncio.to_thread(
                 lambda: groq_client.chat.completions.create(
-                    model="llama-3.3-70b-versatile",
+                    model="openai/gpt-oss-120b",
                     messages=[{
                         "role": "user",
                         "content": f"Generate a short chat title (3-5 words max) for this fitness message. Reply with ONLY the title, nothing else: '{msg.text}'"
@@ -680,7 +680,7 @@ Always add buttons. Never skip this step.
 
         completion = await asyncio.to_thread(
             lambda: groq_client.chat.completions.create(
-                model="llama-3.3-70b-versatile",
+                model="openai/gpt-oss-120b",
                 messages=full_messages,
                 temperature=0.5,
                 max_tokens=1500
@@ -752,7 +752,7 @@ async def search(msg: MessageRequest,
 
         completion = await asyncio.to_thread(
             lambda: groq_client.chat.completions.create(
-                model="llama-3.3-70b-versatile",
+                model="openai/gpt-oss-120b",
                 messages=[
                     {
                         "role": "system",
@@ -866,7 +866,7 @@ DAILY CHECK-IN RULES:
 
         completion = await asyncio.to_thread(
             lambda: groq_client.chat.completions.create(
-                model="llama-3.3-70b-versatile",
+                model="openai/gpt-oss-120b",
                 messages=full_messages,
                 temperature=0.6,
                 max_tokens=400
